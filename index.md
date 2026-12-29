@@ -16,23 +16,26 @@ Fragen zum Datenschutz kannst du jederzeit an diese Adresse richten.
 
 ## Kurzfassung
 
-Mortello erhebt keine personenbezogenen Daten und übermittelt keine Daten an den Entwickler oder an Dritte. Die App hat keinen Internetzugriff, enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge und kein Benutzerkonto. Alles, was die App speichert, bleibt auf deinem Gerät.
+Mortello erhebt keine personenbezogenen Daten und übermittelt keine Daten an den Entwickler oder an Dritte. Die App hat keinen Internetzugriff, enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge und kein Benutzerkonto. Alles, was die App speichert, bleibt auf deinem Gerät, außer du nutzt die Android-Sicherung (siehe unten).
 
 ## Zugriff auf deine Musik
 
 Mortello liest nur die Ordner, die du selbst über die Ordnerauswahl von Android freigibst. Auf andere Dateien oder Ordner hat die App keinen Zugriff. Die Freigabe kannst du jederzeit in der App oder in den Android-Einstellungen widerrufen.
 
-Die Musikdateien werden ausschließlich auf dem Gerät gelesen und abgespielt. Sie werden weder kopiert noch hochgeladen.
+Mortello spielt die Musikdateien auf deinem Gerät ab und lädt sie nirgendwo hoch. Wählst du einen Ordner, den eine andere App bereitstellt, zum Beispiel eine Cloud-App, kann diese App die Dateien aus dem Internet laden. Dafür gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
 
-Während der Wiedergabe gibt die App Titel- und Ordnernamen sowie ein vorhandenes Cover an die Mediensteuerung von Android weiter. Diese Angaben erscheinen in der Benachrichtigung und auf dem Sperrbildschirm. Verbundene Geräte wie Bluetooth-Kopfhörer, Autoradios oder Smartwatches können sie ebenfalls anzeigen. Das geschieht über das System, nicht über eine Verbindung zum Entwickler.
+Während der Wiedergabe gibt die App Titelangaben wie Titel, Interpret und Album, den Datei- und Ordnernamen sowie ein vorhandenes Cover an die Mediensteuerung von Android weiter. Diese Angaben erscheinen in der Benachrichtigung und auf dem Sperrbildschirm. Verbundene Geräte wie Bluetooth-Kopfhörer, Autoradios oder Smartwatches können sie ebenfalls anzeigen. Das geschieht über das System, nicht über eine Verbindung zum Entwickler.
 
 ## Auf dem Gerät gespeicherte Daten
 
 Damit die App sich deine Einstellungen merkt, speichert sie lokal im privaten App-Speicher:
 
 - die freigegebenen Musikordner
-- den zuletzt gespielten Ordner und die zuletzt gewählte Wiedergabeliste
-- Einstellungen wie App-Sprache, Equalizer, Zufallswiedergabe, Wiederholen und Sleep-Timer
+- den zuletzt angezeigten Ordner und die zuletzt gewählte Wiedergabeliste
+- die Einstellungen für App-Sprache und Equalizer sowie den Schalter „Letzten Ordner merken“
+- ob die Ersteinrichtung abgeschlossen ist
+
+Zufallswiedergabe, Wiederholen und Sleep-Timer gelten nur für die laufende Wiedergabe und werden nicht dauerhaft gespeichert.
 
 Andere Apps können auf diese Daten nicht zugreifen. Wenn du die App-Daten löschst oder die App deinstallierst, werden sie entfernt.
 
@@ -85,30 +88,33 @@ The controller for the Mortello app within the meaning of the General Data Prote
 W. Fell\
 Friedhofstr. 36\
 30453 Hannover\
-Deutschland\
-E-Mail: fazoletty@gmail.com
+Germany\
+Email: fazoletty@gmail.com
 
 You can send questions about privacy to this address at any time.
 
 ## Summary
 
-Mortello does not collect any personal data and does not transmit any data to the developer or to third parties. The app has no internet access, no ads, no analytics or tracking tools and no user account. Everything the app stores stays on your device.
+Mortello does not collect any personal data and does not transmit any data to the developer or to third parties. The app has no internet access, no ads, no analytics or tracking tools and no user account. Everything the app stores stays on your device unless you use Android backup (see below).
 
 ## Access to your music
 
 Mortello only reads the folders you grant access to yourself via the Android folder picker. The app has no access to any other files or folders. You can revoke access at any time in the app or in the Android settings.
 
-Music files are only read and played on your device. They are never copied or uploaded.
+Mortello plays the music files on your device and does not upload them anywhere. If you choose a folder provided by another app, such as a cloud storage app, that app may download the files from the internet. The privacy policy of the respective provider applies to this.
 
-During playback, the app passes track and folder names and any available cover image to the Android media controls. This information appears in the notification and on the lock screen. Connected devices such as Bluetooth headphones, car radios or smartwatches may display it too. This happens through the system, not through any connection to the developer.
+During playback, the app passes track details such as title, artist and album, the file and folder name and any available cover image to the Android media controls. This information appears in the notification and on the lock screen. Connected devices such as Bluetooth headphones, car radios or smartwatches may display it too. This happens through the system, not through any connection to the developer.
 
 ## Data stored on your device
 
 To remember your settings, the app stores the following in its private app storage:
 
 - the music folders you granted access to
-- the last played folder and the last selected playlist
-- settings such as app language, equalizer, shuffle, repeat and sleep timer
+- the last viewed folder and the last selected playlist
+- the settings for app language and equalizer, and whether to remember the last folder
+- whether the initial setup has been completed
+
+Shuffle, repeat and sleep timer only apply to the current playback session and are not stored permanently.
 
 Other apps cannot access this data. It is removed when you clear the app data or uninstall the app.
 
