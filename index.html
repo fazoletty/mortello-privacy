@@ -47,11 +47,11 @@ address { font-style: normal; }
 <p>Fragen zum Datenschutz kannst du jederzeit an diese E-Mail-Adresse richten.</p>
 
 <h2>Kurzfassung</h2>
-<p>Mortello erhebt keine personenbezogenen Daten und übermittelt keine Daten an den Entwickler oder an Dritte. Die App hat keinen Internetzugriff, enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge und kein Benutzerkonto. Alles, was die App speichert, bleibt auf deinem Gerät, außer du nutzt die Android-Sicherung (siehe unten).</p>
+<p>Der Entwickler erhält über Mortello keine Daten von dir. Die App enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge und kein Benutzerkonto. Eine Internetverbindung baut sie nur auf, wenn du für die Funktion „Spuren“ das Modell herunterlädst. Dabei erhält GitHub technische Daten wie deine IP-Adresse (siehe unten). Deine Musik wird nirgendwo hochgeladen. Alles, was die App speichert, bleibt auf deinem Gerät, außer du nutzt die Android-Sicherung (siehe unten).</p>
 
 <h2>Zugriff auf deine Musik</h2>
 <p>Mortello liest nur die Ordner, die du selbst über die Ordnerauswahl von Android freigibst. Auf andere Dateien oder Ordner hat die App keinen Zugriff. Die Freigabe kannst du jederzeit in der App oder in den Android-Einstellungen widerrufen.</p>
-<p>Mortello spielt die Musikdateien auf deinem Gerät ab und lädt sie nirgendwo hoch. Wählst du einen Ordner, den eine andere App bereitstellt, zum Beispiel eine Cloud-App, kann diese App die Dateien aus dem Internet laden. Dafür gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+<p>Mortello spielt die Musikdateien auf deinem Gerät ab und lädt sie nirgendwo hoch. Auch das Trennen eines Titels in Spuren läuft vollständig auf deinem Gerät. Wählst du einen Ordner, den eine andere App bereitstellt, zum Beispiel eine Cloud-App, kann diese App die Dateien aus dem Internet laden. Dafür gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
 <p>Während der Wiedergabe gibt die App Titelangaben wie Titel, Interpret und Album, den Datei- und Ordnernamen sowie ein vorhandenes Cover an die Mediensteuerung von Android weiter. Diese Angaben erscheinen in der Benachrichtigung und auf dem Sperrbildschirm. Verbundene Geräte wie Bluetooth-Kopfhörer, Autoradios oder Smartwatches können sie ebenfalls anzeigen. Das geschieht über das System, nicht über eine Verbindung zum Entwickler.</p>
 
 <h2>Auf dem Gerät gespeicherte Daten</h2>
@@ -61,12 +61,15 @@ address { font-style: normal; }
 <li>den zuletzt angezeigten Ordner und die zuletzt gewählte Wiedergabeliste</li>
 <li>die Einstellungen für App-Sprache und Equalizer sowie den Schalter „Letzten Ordner merken“</li>
 <li>ob die Ersteinrichtung abgeschlossen ist</li>
+<li>das Modell für die Funktion „Spuren“ (rund 79 MB), wenn du es heruntergeladen hast</li>
+<li>für Titel, die du vorbereitet hast: die vier getrennten Spuren als Tondateien sowie Größe und Änderungsdatum der Musikdatei</li>
 </ul>
 <p>Zufallswiedergabe, Wiederholen und Sleep-Timer gelten nur für die laufende Wiedergabe und werden nicht dauerhaft gespeichert.</p>
+<p>Modell und vorbereitete Spuren kannst du jederzeit in den Einstellungen der App löschen. Belegen die Spuren mehr als 1 GB, entfernt die App die am längsten nicht genutzten automatisch. Deine Musikdateien bleiben dabei unverändert.</p>
 <p>Andere Apps können auf diese Daten nicht zugreifen. Wenn du die App-Daten löschst oder die App deinstallierst, werden sie entfernt.</p>
 
 <h2>Android-Sicherung</h2>
-<p>Wenn du die Sicherung von Android aktiviert hast, übernimmt das System einige Einstellungen in deine Gerätesicherung, zum Beispiel beim Wechsel auf ein neues Gerät. Gesichert werden nur App-Sprache, Equalizer und die Einstellung, ob der letzte Ordner gemerkt werden soll. Die Liste deiner Musikordner und die Musikdateien sind davon ausgenommen.</p>
+<p>Wenn du die Sicherung von Android aktiviert hast, übernimmt das System einige Einstellungen in deine Gerätesicherung, zum Beispiel beim Wechsel auf ein neues Gerät. Gesichert werden nur App-Sprache, Equalizer und die Einstellung, ob der letzte Ordner gemerkt werden soll. Die Liste deiner Musikordner, die Musikdateien, das Modell und die vorbereiteten Spuren sind davon ausgenommen.</p>
 <p>Die Sicherung läuft über dein Google-Konto und unterliegt den Datenschutzbestimmungen von Google. Der Entwickler hat darauf keinen Zugriff. Du kannst die Sicherung in den Android-Einstellungen ausschalten.</p>
 
 <h2>Berechtigungen</h2>
@@ -75,13 +78,20 @@ address { font-style: normal; }
 <thead><tr><th scope="col">Berechtigung</th><th scope="col">Zweck</th></tr></thead>
 <tbody>
 <tr><td>Vordergrunddienst für Medienwiedergabe</td><td>Musik läuft weiter, wenn die App im Hintergrund ist</td></tr>
-<tr><td>Gerät wach halten</td><td>Die Wiedergabe bricht bei ausgeschaltetem Bildschirm nicht ab</td></tr>
-<tr><td>Netzwerkstatus lesen</td><td>Bringt die Wiedergabe-Bibliothek mit. Mortello baut keine Internetverbindung auf.</td></tr>
+<tr><td>Gerät wach halten</td><td>Wiedergabe, Modell-Download und Vorbereiten der Spuren brechen bei ausgeschaltetem Bildschirm nicht ab</td></tr>
+<tr><td>Netzwerkstatus lesen</td><td>Bringt die Wiedergabe-Bibliothek mit. Mortello selbst wertet den Netzwerkstatus nicht aus.</td></tr>
+<tr><td>Vordergrunddienst für Datenverarbeitung</td><td>Modell-Download und Vorbereiten der Spuren laufen weiter, wenn die App im Hintergrund ist</td></tr>
+<tr><td>Internetzugriff</td><td>Nur für den Download des Modells von GitHub</td></tr>
 </tbody>
 </table>
 
+<h2>Modell-Download von GitHub</h2>
+<p>Mit der Funktion „Spuren“ kannst du Gesang, Schlagzeug, Bass und Instrumente eines Titels einzeln regeln. Dafür braucht die App ein Modell. Sie lädt es erst herunter, wenn du auf „Modell herunterladen“ tippst. Ohne diesen Schritt baut Mortello keine Internetverbindung auf.</p>
+<p>Die Dateien liegen bei GitHub, einem Dienst der GitHub, Inc. (USA). Beim Download verarbeitet GitHub technische Daten wie deine IP-Adresse, den Zeitpunkt, die abgerufenen Dateien und den App-Namen „Mortello“. Angaben zu deiner Musik, deinen Einstellungen oder deinem Gerätemodell sendet die App nicht. Der Entwickler sieht bei GitHub nur, wie oft die Dateien insgesamt heruntergeladen wurden.</p>
+<p>Rechtsgrundlage ist die Bereitstellung der von dir angeforderten Funktion (Art. 6 Abs. 1 Buchst. b DSGVO). Für die Verarbeitung durch GitHub gilt die <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
 <h2>Weitergabe an Dritte und Google Play</h2>
-<p>Der Entwickler gibt keine Daten weiter, verkauft keine Daten und nutzt sie nicht für Werbung, weil die App keine Daten erhebt.</p>
+<p>Der Entwickler erhält über die App keine Daten, verkauft keine Daten und nutzt keine für Werbung. Technische Daten gehen nur beim Modell-Download an GitHub (siehe oben).</p>
 <p>Mortello wird über Google Play vertrieben. Beim Herunterladen und bei Updates verarbeitet Google Daten wie dein Google-Konto und Geräteinformationen. Dafür gilt die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>. Absturz- und Leistungsberichte, die Android mit deiner Einwilligung an Google sendet, sieht der Entwickler nur in zusammengefasster und anonymisierter Form in der Google Play Console.</p>
 
 <h2>Diese Webseite und Kontakt per E-Mail</h2>
@@ -97,7 +107,7 @@ address { font-style: normal; }
 
 <h2>Änderungen</h2>
 <p>Wenn sich die App so ändert, dass sie Daten verarbeitet, wird diese Datenschutzerklärung vorher angepasst. Es gilt die jeweils hier veröffentlichte Fassung.</p>
-<p class="date">Stand: 29. Dezember 2026</p>
+<p class="date">Stand: 1. Januar 2027</p>
 </article>
 
 <article id="en" lang="en">
@@ -109,11 +119,11 @@ address { font-style: normal; }
 <p>You can send questions about privacy to this email address at any time.</p>
 
 <h2>Summary</h2>
-<p>Mortello does not collect any personal data and does not transmit any data to the developer or to third parties. The app has no internet access, no ads, no analytics or tracking tools and no user account. Everything the app stores stays on your device unless you use Android backup (see below).</p>
+<p>The developer receives no data about you through Mortello. The app has no ads, no analytics or tracking tools and no user account. It only connects to the internet if you download the model for the “Stems” feature. GitHub then receives technical data such as your IP address (see below). Your music is not uploaded anywhere. Everything the app stores stays on your device unless you use Android backup (see below).</p>
 
 <h2>Access to your music</h2>
 <p>Mortello only reads the folders you grant access to yourself via the Android folder picker. The app has no access to any other files or folders. You can revoke access at any time in the app or in the Android settings.</p>
-<p>Mortello plays the music files on your device and does not upload them anywhere. If you choose a folder provided by another app, such as a cloud storage app, that app may download the files from the internet. The privacy policy of the respective provider applies to this.</p>
+<p>Mortello plays the music files on your device and does not upload them anywhere. Separating a song into stems also takes place entirely on your device. If you choose a folder provided by another app, such as a cloud storage app, that app may download the files from the internet. The privacy policy of the respective provider applies to this.</p>
 <p>During playback, the app passes track details such as title, artist and album, the file and folder name and any available cover image to the Android media controls. This information appears in the notification and on the lock screen. Connected devices such as Bluetooth headphones, car radios or smartwatches may display it too. This happens through the system, not through any connection to the developer.</p>
 
 <h2>Data stored on your device</h2>
@@ -123,12 +133,15 @@ address { font-style: normal; }
 <li>the last viewed folder and the last selected playlist</li>
 <li>the settings for app language and equalizer, and the “Remember last folder” switch</li>
 <li>whether the initial setup has been completed</li>
+<li>the model for the “Stems” feature (around 79 MB), if you have downloaded it</li>
+<li>for songs you have prepared: the four separated stems as audio files, and the size and modification date of the music file</li>
 </ul>
 <p>Shuffle, repeat and sleep timer only apply to the current playback session and are not stored permanently.</p>
+<p>You can delete the model and the prepared stems at any time in the app settings. If the stems take up more than 1 GB, the app automatically removes those that have gone unused the longest. Your music files remain unchanged.</p>
 <p>Other apps cannot access this data. It is removed when you clear the app data or uninstall the app.</p>
 
 <h2>Android backup</h2>
-<p>If you have enabled Android backup, the system includes some settings in your device backup, for example when you switch to a new device. Only the app language, the equalizer and the setting whether to remember the last folder are backed up. Your list of music folders and the music files are excluded.</p>
+<p>If you have enabled Android backup, the system includes some settings in your device backup, for example when you switch to a new device. Only the app language, the equalizer and the setting whether to remember the last folder are backed up. Your list of music folders, the music files, the model and the prepared stems are excluded.</p>
 <p>The backup runs through your Google account and is subject to Google’s privacy policy. The developer has no access to it. You can turn off backup in the Android settings.</p>
 
 <h2>Permissions</h2>
@@ -137,13 +150,20 @@ address { font-style: normal; }
 <thead><tr><th scope="col">Permission</th><th scope="col">Purpose</th></tr></thead>
 <tbody>
 <tr><td>Foreground service for media playback</td><td>Music keeps playing while the app is in the background</td></tr>
-<tr><td>Keep device awake</td><td>Playback does not stop when the screen is off</td></tr>
-<tr><td>Read network state</td><td>Included by the playback library. Mortello does not connect to the internet.</td></tr>
+<tr><td>Keep device awake</td><td>Playback, the model download and the preparation of stems do not stop when the screen is off</td></tr>
+<tr><td>Read network state</td><td>Included by the playback library. Mortello itself does not evaluate the network state.</td></tr>
+<tr><td>Foreground service for data processing</td><td>The model download and the preparation of stems continue while the app is in the background</td></tr>
+<tr><td>Internet access</td><td>Only for downloading the model from GitHub</td></tr>
 </tbody>
 </table>
 
+<h2>Model download from GitHub</h2>
+<p>The “Stems” feature lets you adjust the vocals, drums, bass and instruments of a song separately. The app needs a model for this. It only downloads the model when you tap “Download model”. Without this step, Mortello does not connect to the internet.</p>
+<p>The files are hosted on GitHub, a service of GitHub, Inc. (USA). During the download, GitHub processes technical data such as your IP address, the time, the files requested and the app name “Mortello”. The app does not send any information about your music, your settings or your device model. On GitHub, the developer only sees how often the files have been downloaded in total.</p>
+<p>The legal basis is the provision of the feature you requested (Art. 6(1)(b) GDPR). The <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a> applies to the processing by GitHub.</p>
+
 <h2>Sharing with third parties and Google Play</h2>
-<p>The developer does not share, sell or use any data for advertising, because the app does not collect any data.</p>
+<p>The developer receives no data through the app, sells no data and uses none for advertising. Technical data is only sent to GitHub when you download the model (see above).</p>
 <p>Mortello is distributed through Google Play. When you download or update the app, Google processes data such as your Google account and device information. <a href="https://policies.google.com/privacy">Google’s privacy policy</a> applies to this. Crash and performance reports that Android sends to Google with your consent are only visible to the developer in aggregated and anonymised form in the Google Play Console.</p>
 
 <h2>This website and contact by email</h2>
@@ -159,7 +179,7 @@ address { font-style: normal; }
 
 <h2>Changes</h2>
 <p>If the app changes so that it processes data, this privacy policy will be updated beforehand. The version published here applies.</p>
-<p class="date">Last updated: 29 December 2026</p>
+<p class="date">Last updated: 1 January 2027</p>
 </article>
 
 <article id="fr" lang="fr">
@@ -171,11 +191,11 @@ address { font-style: normal; }
 <p>Vous pouvez envoyer vos questions sur la protection des données à cette adresse e-mail à tout moment.</p>
 
 <h2>En bref</h2>
-<p>Mortello ne collecte aucune donnée personnelle et ne transmet aucune donnée au développeur ni à des tiers. L’application n’a pas accès à Internet et ne contient ni publicité, ni outil d’analyse ou de suivi, ni compte utilisateur. Tout ce que l’application enregistre reste sur votre appareil, sauf si vous utilisez la sauvegarde Android (voir ci-dessous).</p>
+<p>Le développeur ne reçoit aucune donnée vous concernant par l’intermédiaire de Mortello. L’application ne contient ni publicité, ni outil d’analyse ou de suivi, ni compte utilisateur. Elle se connecte à Internet uniquement si vous téléchargez le modèle de la fonction « Pistes ». GitHub reçoit alors des données techniques telles que votre adresse IP (voir ci-dessous). Votre musique n’est envoyée nulle part. Tout ce que l’application enregistre reste sur votre appareil, sauf si vous utilisez la sauvegarde Android (voir ci-dessous).</p>
 
 <h2>Accès à votre musique</h2>
 <p>Mortello lit uniquement les dossiers auxquels vous donnez vous-même accès au moyen du sélecteur de dossiers d’Android. L’application n’a accès à aucun autre fichier ou dossier. Vous pouvez retirer cet accès à tout moment dans l’application ou dans les paramètres d’Android.</p>
-<p>Mortello lit les fichiers musicaux sur votre appareil et ne les envoie nulle part. Si vous choisissez un dossier fourni par une autre application, par exemple une application de stockage en ligne, celle-ci peut télécharger les fichiers depuis Internet. La politique de confidentialité du fournisseur concerné s’applique alors.</p>
+<p>Mortello lit les fichiers musicaux sur votre appareil et ne les envoie nulle part. La séparation d’un morceau en pistes s’effectue elle aussi entièrement sur votre appareil. Si vous choisissez un dossier fourni par une autre application, par exemple une application de stockage en ligne, celle-ci peut télécharger les fichiers depuis Internet. La politique de confidentialité du fournisseur concerné s’applique alors.</p>
 <p>Pendant la lecture, l’application transmet aux commandes multimédias d’Android des informations sur le morceau, comme le titre, l’artiste et l’album, le nom du fichier et du dossier ainsi que la pochette si elle existe. Ces informations apparaissent dans la notification et sur l’écran de verrouillage. Les appareils connectés, comme un casque Bluetooth, un autoradio ou une montre connectée, peuvent aussi les afficher. Cela passe par le système et non par une connexion au développeur.</p>
 
 <h2>Données enregistrées sur l’appareil</h2>
@@ -185,12 +205,15 @@ address { font-style: normal; }
 <li>le dernier dossier affiché et la dernière playlist sélectionnée</li>
 <li>les réglages de la langue de l’application et de l’égaliseur, ainsi que l’option « Mémoriser le dernier dossier »</li>
 <li>si la configuration initiale est terminée</li>
+<li>le modèle de la fonction « Pistes » (environ 79 Mo), si vous l’avez téléchargé</li>
+<li>pour les morceaux que vous avez préparés : les quatre pistes séparées sous forme de fichiers audio, ainsi que la taille et la date de modification du fichier musical</li>
 </ul>
 <p>La lecture aléatoire, la répétition et la minuterie de mise en veille ne concernent que la lecture en cours et ne sont pas enregistrées durablement.</p>
+<p>Vous pouvez supprimer le modèle et les pistes préparées à tout moment dans les paramètres de l’application. Si les pistes occupent plus de 1 Go, l’application supprime automatiquement celles qui n’ont pas été utilisées depuis le plus longtemps. Vos fichiers musicaux restent inchangés.</p>
 <p>Les autres applications ne peuvent pas accéder à ces données. Elles sont supprimées lorsque vous effacez les données de l’application ou que vous la désinstallez.</p>
 
 <h2>Sauvegarde Android</h2>
-<p>Si vous avez activé la sauvegarde Android, le système inclut certains réglages dans la sauvegarde de votre appareil, par exemple lorsque vous changez d’appareil. Seuls la langue de l’application, l’égaliseur et l’option de mémorisation du dernier dossier sont sauvegardés. La liste de vos dossiers de musique et les fichiers musicaux en sont exclus.</p>
+<p>Si vous avez activé la sauvegarde Android, le système inclut certains réglages dans la sauvegarde de votre appareil, par exemple lorsque vous changez d’appareil. Seuls la langue de l’application, l’égaliseur et l’option de mémorisation du dernier dossier sont sauvegardés. La liste de vos dossiers de musique, les fichiers musicaux, le modèle et les pistes préparées en sont exclus.</p>
 <p>La sauvegarde passe par votre compte Google et est soumise à la politique de confidentialité de Google. Le développeur n’y a pas accès. Vous pouvez désactiver la sauvegarde dans les paramètres d’Android.</p>
 
 <h2>Autorisations</h2>
@@ -199,13 +222,20 @@ address { font-style: normal; }
 <thead><tr><th scope="col">Autorisation</th><th scope="col">Finalité</th></tr></thead>
 <tbody>
 <tr><td>Service de premier plan pour la lecture multimédia</td><td>La musique continue lorsque l’application est en arrière-plan</td></tr>
-<tr><td>Maintenir l’appareil actif</td><td>La lecture ne s’interrompt pas lorsque l’écran est éteint</td></tr>
-<tr><td>Lire l’état du réseau</td><td>Ajoutée par la bibliothèque de lecture. Mortello n’établit aucune connexion Internet.</td></tr>
+<tr><td>Maintenir l’appareil actif</td><td>La lecture, le téléchargement du modèle et la préparation des pistes ne s’interrompent pas lorsque l’écran est éteint</td></tr>
+<tr><td>Lire l’état du réseau</td><td>Ajoutée par la bibliothèque de lecture. Mortello n’exploite pas elle-même l’état du réseau.</td></tr>
+<tr><td>Service de premier plan pour le traitement de données</td><td>Le téléchargement du modèle et la préparation des pistes continuent lorsque l’application est en arrière-plan</td></tr>
+<tr><td>Accès à Internet</td><td>Uniquement pour télécharger le modèle depuis GitHub</td></tr>
 </tbody>
 </table>
 
+<h2>Téléchargement du modèle depuis GitHub</h2>
+<p>La fonction « Pistes » vous permet de régler séparément la voix, la batterie, la basse et les instruments d’un morceau. L’application a besoin d’un modèle pour cela. Elle ne le télécharge que lorsque vous appuyez sur « Télécharger le modèle ». Sans cette action, Mortello n’établit aucune connexion Internet.</p>
+<p>Les fichiers sont hébergés sur GitHub, un service de GitHub, Inc. (États-Unis). Lors du téléchargement, GitHub traite des données techniques telles que votre adresse IP, l’heure, les fichiers demandés et le nom de l’application « Mortello ». L’application n’envoie aucune information sur votre musique, vos réglages ou le modèle de votre appareil. Sur GitHub, le développeur voit uniquement le nombre total de téléchargements des fichiers.</p>
+<p>La base juridique est la fourniture de la fonction que vous avez demandée (art. 6, paragraphe 1, point b), du RGPD). La <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a> s’applique au traitement effectué par GitHub.</p>
+
 <h2>Transmission à des tiers et Google Play</h2>
-<p>Le développeur ne transmet et ne vend aucune donnée et n’en utilise aucune à des fins publicitaires, car l’application ne collecte pas de données.</p>
+<p>Le développeur ne reçoit aucune donnée par l’intermédiaire de l’application, n’en vend aucune et n’en utilise aucune à des fins publicitaires. Des données techniques ne sont transmises à GitHub que lors du téléchargement du modèle (voir ci-dessus).</p>
 <p>Mortello est distribuée par Google Play. Lors du téléchargement et des mises à jour, Google traite des données telles que votre compte Google et des informations sur l’appareil. Les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> s’appliquent. Le développeur ne voit les rapports de plantage et de performance qu’Android envoie à Google avec votre consentement que sous forme agrégée et anonymisée dans la Google Play Console.</p>
 
 <h2>Ce site web et contact par e-mail</h2>
@@ -221,7 +251,7 @@ address { font-style: normal; }
 
 <h2>Modifications</h2>
 <p>Si l’application évolue de telle sorte qu’elle traite des données, cette politique de confidentialité sera adaptée au préalable. La version publiée ici fait foi.</p>
-<p class="date">Dernière mise à jour : 29 décembre 2026</p>
+<p class="date">Dernière mise à jour : 1er janvier 2027</p>
 </article>
 
 <article id="es" lang="es">
@@ -233,11 +263,11 @@ address { font-style: normal; }
 <p>Puedes enviar tus preguntas sobre privacidad a esta dirección de correo en cualquier momento.</p>
 
 <h2>Resumen</h2>
-<p>Mortello no recoge datos personales ni transmite datos al desarrollador ni a terceros. La aplicación no tiene acceso a Internet y no contiene publicidad, herramientas de análisis o seguimiento ni cuentas de usuario. Todo lo que guarda la aplicación permanece en tu dispositivo, salvo que utilices la copia de seguridad de Android (véase más abajo).</p>
+<p>El desarrollador no recibe datos sobre ti a través de Mortello. La aplicación no contiene publicidad, herramientas de análisis o seguimiento ni cuentas de usuario. Solo se conecta a Internet si descargas el modelo de la función «Pistas». En ese caso, GitHub recibe datos técnicos como tu dirección IP (véase más abajo). Tu música no se sube a ningún sitio. Todo lo que guarda la aplicación permanece en tu dispositivo, salvo que utilices la copia de seguridad de Android (véase más abajo).</p>
 
 <h2>Acceso a tu música</h2>
 <p>Mortello solo lee las carpetas a las que tú das acceso mediante el selector de carpetas de Android. La aplicación no tiene acceso a otros archivos o carpetas. Puedes retirar el acceso en cualquier momento en la aplicación o en los ajustes de Android.</p>
-<p>Mortello reproduce los archivos de música en tu dispositivo y no los sube a ningún sitio. Si eliges una carpeta proporcionada por otra aplicación, por ejemplo una de almacenamiento en la nube, esa aplicación puede descargar los archivos de Internet. En ese caso se aplica la política de privacidad del proveedor correspondiente.</p>
+<p>Mortello reproduce los archivos de música en tu dispositivo y no los sube a ningún sitio. La separación de una canción en pistas también se realiza por completo en tu dispositivo. Si eliges una carpeta proporcionada por otra aplicación, por ejemplo una de almacenamiento en la nube, esa aplicación puede descargar los archivos de Internet. En ese caso se aplica la política de privacidad del proveedor correspondiente.</p>
 <p>Durante la reproducción, la aplicación transmite a los controles multimedia de Android datos de la pista, como el título, el artista y el álbum, el nombre del archivo y de la carpeta y la carátula, si existe. Esta información aparece en la notificación y en la pantalla de bloqueo. Los dispositivos conectados, como auriculares Bluetooth, radios de coche o relojes inteligentes, también pueden mostrarla. Esto se realiza a través del sistema, no mediante una conexión con el desarrollador.</p>
 
 <h2>Datos guardados en el dispositivo</h2>
@@ -247,12 +277,15 @@ address { font-style: normal; }
 <li>la última carpeta mostrada y la última lista de reproducción seleccionada</li>
 <li>los ajustes de idioma de la aplicación y del ecualizador, así como la opción «Recordar la última carpeta»</li>
 <li>si se ha completado la configuración inicial</li>
+<li>el modelo de la función «Pistas» (unos 79 MB), si lo has descargado</li>
+<li>de las canciones que has preparado: las cuatro pistas separadas como archivos de audio, así como el tamaño y la fecha de modificación del archivo de música</li>
 </ul>
 <p>La reproducción aleatoria, la repetición y el temporizador de apagado solo se aplican a la reproducción en curso y no se guardan de forma permanente.</p>
+<p>Puedes eliminar el modelo y las pistas preparadas en cualquier momento en los ajustes de la aplicación. Si las pistas ocupan más de 1 GB, la aplicación elimina automáticamente las que llevan más tiempo sin usarse. Tus archivos de música no se modifican.</p>
 <p>Otras aplicaciones no pueden acceder a estos datos. Se eliminan cuando borras los datos de la aplicación o la desinstalas.</p>
 
 <h2>Copia de seguridad de Android</h2>
-<p>Si has activado la copia de seguridad de Android, el sistema incluye algunos ajustes en la copia de tu dispositivo, por ejemplo al cambiar a un dispositivo nuevo. Solo se guardan el idioma de la aplicación, el ecualizador y la opción de recordar la última carpeta. La lista de tus carpetas de música y los archivos de música quedan excluidos.</p>
+<p>Si has activado la copia de seguridad de Android, el sistema incluye algunos ajustes en la copia de tu dispositivo, por ejemplo al cambiar a un dispositivo nuevo. Solo se guardan el idioma de la aplicación, el ecualizador y la opción de recordar la última carpeta. La lista de tus carpetas de música, los archivos de música, el modelo y las pistas preparadas quedan excluidos.</p>
 <p>La copia de seguridad se realiza a través de tu cuenta de Google y está sujeta a la política de privacidad de Google. El desarrollador no tiene acceso a ella. Puedes desactivar la copia de seguridad en los ajustes de Android.</p>
 
 <h2>Permisos</h2>
@@ -261,13 +294,20 @@ address { font-style: normal; }
 <thead><tr><th scope="col">Permiso</th><th scope="col">Finalidad</th></tr></thead>
 <tbody>
 <tr><td>Servicio en primer plano para la reproducción multimedia</td><td>La música sigue sonando cuando la aplicación está en segundo plano</td></tr>
-<tr><td>Mantener activo el dispositivo</td><td>La reproducción no se interrumpe con la pantalla apagada</td></tr>
-<tr><td>Leer el estado de la red</td><td>Lo incluye la biblioteca de reproducción. Mortello no se conecta a Internet.</td></tr>
+<tr><td>Mantener activo el dispositivo</td><td>La reproducción, la descarga del modelo y la preparación de las pistas no se interrumpen con la pantalla apagada</td></tr>
+<tr><td>Leer el estado de la red</td><td>Lo incluye la biblioteca de reproducción. Mortello no evalúa por sí misma el estado de la red.</td></tr>
+<tr><td>Servicio en primer plano para el tratamiento de datos</td><td>La descarga del modelo y la preparación de las pistas continúan cuando la aplicación está en segundo plano</td></tr>
+<tr><td>Acceso a Internet</td><td>Solo para descargar el modelo desde GitHub</td></tr>
 </tbody>
 </table>
 
+<h2>Descarga del modelo desde GitHub</h2>
+<p>La función «Pistas» te permite ajustar por separado la voz, la batería, el bajo y los instrumentos de una canción. Para ello, la aplicación necesita un modelo. Solo lo descarga cuando pulsas «Descargar modelo». Sin este paso, Mortello no se conecta a Internet.</p>
+<p>Los archivos están alojados en GitHub, un servicio de GitHub, Inc. (EE. UU.). Durante la descarga, GitHub trata datos técnicos como tu dirección IP, la hora, los archivos solicitados y el nombre de la aplicación, «Mortello». La aplicación no envía información sobre tu música, tus ajustes ni el modelo de tu dispositivo. En GitHub, el desarrollador solo ve cuántas veces se han descargado los archivos en total.</p>
+<p>La base jurídica es la prestación de la función que has solicitado (art. 6, apartado 1, letra b), del RGPD). Al tratamiento por parte de GitHub se le aplica la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p>
+
 <h2>Transmisión a terceros y Google Play</h2>
-<p>El desarrollador no transmite ni vende datos ni los utiliza con fines publicitarios, porque la aplicación no recoge datos.</p>
+<p>El desarrollador no recibe datos a través de la aplicación, no vende datos ni los utiliza con fines publicitarios. Solo se transmiten datos técnicos a GitHub al descargar el modelo (véase más arriba).</p>
 <p>Mortello se distribuye a través de Google Play. Al descargar o actualizar la aplicación, Google trata datos como tu cuenta de Google e información del dispositivo. Se aplica la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>. El desarrollador solo ve de forma agregada y anonimizada en Google Play Console los informes de fallos y de rendimiento que Android envía a Google con tu consentimiento.</p>
 
 <h2>Este sitio web y contacto por correo electrónico</h2>
@@ -283,7 +323,7 @@ address { font-style: normal; }
 
 <h2>Cambios</h2>
 <p>Si la aplicación cambia de forma que trate datos, esta política de privacidad se adaptará previamente. Se aplica la versión publicada aquí en cada momento.</p>
-<p class="date">Última actualización: 29 de diciembre de 2026</p>
+<p class="date">Última actualización: 1 de enero de 2027</p>
 </article>
 
 <article id="it" lang="it">
@@ -295,11 +335,11 @@ address { font-style: normal; }
 <p>Puoi inviare domande sulla privacy a questo indirizzo e-mail in qualsiasi momento.</p>
 
 <h2>In breve</h2>
-<p>Mortello non raccoglie dati personali e non trasmette dati allo sviluppatore o a terzi. L’app non ha accesso a Internet e non contiene pubblicità, strumenti di analisi o tracciamento né account utente. Tutto ciò che l’app salva rimane sul tuo dispositivo, a meno che tu non utilizzi il backup di Android (vedi sotto).</p>
+<p>Lo sviluppatore non riceve dati su di te tramite Mortello. L’app non contiene pubblicità, strumenti di analisi o tracciamento né account utente. Si connette a Internet solo se scarichi il modello per la funzione «Tracce». In tal caso GitHub riceve dati tecnici come il tuo indirizzo IP (vedi sotto). La tua musica non viene caricata da nessuna parte. Tutto ciò che l’app salva rimane sul tuo dispositivo, a meno che tu non utilizzi il backup di Android (vedi sotto).</p>
 
 <h2>Accesso alla tua musica</h2>
 <p>Mortello legge solo le cartelle a cui dai accesso tu stesso tramite il selettore di cartelle di Android. L’app non ha accesso ad altri file o cartelle. Puoi revocare l’accesso in qualsiasi momento nell’app o nelle impostazioni di Android.</p>
-<p>Mortello riproduce i file musicali sul tuo dispositivo e non li carica da nessuna parte. Se scegli una cartella fornita da un’altra app, ad esempio un’app di archiviazione cloud, questa può scaricare i file da Internet. In tal caso si applica l’informativa sulla privacy del rispettivo fornitore.</p>
+<p>Mortello riproduce i file musicali sul tuo dispositivo e non li carica da nessuna parte. Anche la separazione di un brano in tracce avviene interamente sul tuo dispositivo. Se scegli una cartella fornita da un’altra app, ad esempio un’app di archiviazione cloud, questa può scaricare i file da Internet. In tal caso si applica l’informativa sulla privacy del rispettivo fornitore.</p>
 <p>Durante la riproduzione, l’app trasmette ai controlli multimediali di Android i dati del brano, come titolo, artista e album, il nome del file e della cartella e la copertina, se presente. Queste informazioni compaiono nella notifica e nella schermata di blocco. Anche i dispositivi collegati, come cuffie Bluetooth, autoradio o smartwatch, possono mostrarle. Ciò avviene tramite il sistema, non tramite una connessione con lo sviluppatore.</p>
 
 <h2>Dati salvati sul dispositivo</h2>
@@ -309,12 +349,15 @@ address { font-style: normal; }
 <li>l’ultima cartella visualizzata e l’ultima playlist selezionata</li>
 <li>le impostazioni della lingua dell’app e dell’equalizzatore, nonché l’opzione «Ricorda l’ultima cartella»</li>
 <li>se la configurazione iniziale è stata completata</li>
+<li>il modello per la funzione «Tracce» (circa 79 MB), se lo hai scaricato</li>
+<li>per i brani che hai preparato: le quattro tracce separate come file audio, nonché la dimensione e la data di modifica del file musicale</li>
 </ul>
 <p>Riproduzione casuale, ripetizione e timer di spegnimento valgono solo per la riproduzione in corso e non vengono salvati in modo permanente.</p>
+<p>Puoi eliminare il modello e le tracce preparate in qualsiasi momento nelle impostazioni dell’app. Se le tracce occupano più di 1 GB, l’app rimuove automaticamente quelle inutilizzate da più tempo. I tuoi file musicali restano invariati.</p>
 <p>Le altre app non possono accedere a questi dati. Vengono rimossi quando cancelli i dati dell’app o la disinstalli.</p>
 
 <h2>Backup di Android</h2>
-<p>Se hai attivato il backup di Android, il sistema include alcune impostazioni nel backup del dispositivo, ad esempio quando passi a un nuovo dispositivo. Vengono salvati solo la lingua dell’app, l’equalizzatore e l’opzione che ricorda l’ultima cartella. L’elenco delle tue cartelle musicali e i file musicali sono esclusi.</p>
+<p>Se hai attivato il backup di Android, il sistema include alcune impostazioni nel backup del dispositivo, ad esempio quando passi a un nuovo dispositivo. Vengono salvati solo la lingua dell’app, l’equalizzatore e l’opzione che ricorda l’ultima cartella. L’elenco delle tue cartelle musicali, i file musicali, il modello e le tracce preparate sono esclusi.</p>
 <p>Il backup avviene tramite il tuo account Google ed è soggetto alle norme sulla privacy di Google. Lo sviluppatore non vi ha accesso. Puoi disattivare il backup nelle impostazioni di Android.</p>
 
 <h2>Autorizzazioni</h2>
@@ -323,13 +366,20 @@ address { font-style: normal; }
 <thead><tr><th scope="col">Autorizzazione</th><th scope="col">Scopo</th></tr></thead>
 <tbody>
 <tr><td>Servizio in primo piano per la riproduzione multimediale</td><td>La musica continua quando l’app è in background</td></tr>
-<tr><td>Mantenere attivo il dispositivo</td><td>La riproduzione non si interrompe a schermo spento</td></tr>
-<tr><td>Leggere lo stato della rete</td><td>Inclusa dalla libreria di riproduzione. Mortello non si connette a Internet.</td></tr>
+<tr><td>Mantenere attivo il dispositivo</td><td>La riproduzione, il download del modello e la preparazione delle tracce non si interrompono a schermo spento</td></tr>
+<tr><td>Leggere lo stato della rete</td><td>Inclusa dalla libreria di riproduzione. Mortello non valuta direttamente lo stato della rete.</td></tr>
+<tr><td>Servizio in primo piano per l’elaborazione dei dati</td><td>Il download del modello e la preparazione delle tracce continuano quando l’app è in background</td></tr>
+<tr><td>Accesso a Internet</td><td>Solo per scaricare il modello da GitHub</td></tr>
 </tbody>
 </table>
 
+<h2>Download del modello da GitHub</h2>
+<p>La funzione «Tracce» ti permette di regolare separatamente voce, batteria, basso e strumenti di un brano. Per farlo, l’app ha bisogno di un modello. Lo scarica solo quando tocchi «Scarica modello». Senza questo passaggio, Mortello non si connette a Internet.</p>
+<p>I file sono ospitati su GitHub, un servizio di GitHub, Inc. (USA). Durante il download, GitHub tratta dati tecnici come il tuo indirizzo IP, l’ora, i file richiesti e il nome dell’app «Mortello». L’app non invia informazioni sulla tua musica, sulle tue impostazioni o sul modello del tuo dispositivo. Su GitHub lo sviluppatore vede solo quante volte i file sono stati scaricati in totale.</p>
+<p>La base giuridica è la fornitura della funzione da te richiesta (art. 6, par. 1, lett. b), GDPR). Al trattamento da parte di GitHub si applica l’<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">informativa sulla privacy di GitHub</a>.</p>
+
 <h2>Trasmissione a terzi e Google Play</h2>
-<p>Lo sviluppatore non trasmette né vende dati e non li utilizza per scopi pubblicitari, perché l’app non raccoglie dati.</p>
+<p>Lo sviluppatore non riceve dati tramite l’app, non vende dati e non ne utilizza per scopi pubblicitari. Dati tecnici vengono trasmessi a GitHub solo durante il download del modello (vedi sopra).</p>
 <p>Mortello è distribuita tramite Google Play. Durante il download e gli aggiornamenti, Google tratta dati come il tuo account Google e informazioni sul dispositivo. Si applicano le <a href="https://policies.google.com/privacy">norme sulla privacy di Google</a>. Lo sviluppatore vede solo in forma aggregata e anonimizzata in Google Play Console i rapporti sugli arresti anomali e sulle prestazioni che Android invia a Google con il tuo consenso.</p>
 
 <h2>Questo sito web e contatto via e-mail</h2>
@@ -345,7 +395,7 @@ address { font-style: normal; }
 
 <h2>Modifiche</h2>
 <p>Se l’app cambia in modo tale da trattare dati, la presente informativa sulla privacy verrà adeguata in anticipo. Vale la versione di volta in volta pubblicata qui.</p>
-<p class="date">Ultimo aggiornamento: 29 dicembre 2026</p>
+<p class="date">Ultimo aggiornamento: 1 gennaio 2027</p>
 </article>
 
 </main>
