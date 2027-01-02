@@ -61,6 +61,7 @@ address { font-style: normal; }
 <li>den zuletzt angezeigten Ordner und die zuletzt gewählte Wiedergabeliste</li>
 <li>die Einstellungen für App-Sprache und Equalizer sowie den Schalter „Letzten Ordner merken“</li>
 <li>ob die Ersteinrichtung abgeschlossen ist</li>
+<li>ob die App schon nach der Erlaubnis für Benachrichtigungen gefragt hat</li>
 <li>das Modell für die Funktion „Spuren“ (rund 79 MB), wenn du es heruntergeladen hast</li>
 <li>für Titel, die du vorbereitet hast: die vier getrennten Spuren als Tondateien sowie Größe und Änderungsdatum der Musikdatei</li>
 </ul>
@@ -73,7 +74,7 @@ address { font-style: normal; }
 <p>Die Sicherung läuft über dein Google-Konto und unterliegt den Datenschutzbestimmungen von Google. Der Entwickler hat darauf keinen Zugriff. Du kannst die Sicherung in den Android-Einstellungen ausschalten.</p>
 
 <h2>Berechtigungen</h2>
-<p>Mortello fragt keine Berechtigungen für Speicher, Medien, Standort, Kontakte, Kamera oder Mikrofon ab. Die App nutzt nur Berechtigungen, die Android ohne Rückfrage erteilt:</p>
+<p>Mortello fragt keine Berechtigungen für Speicher, Medien, Standort, Kontakte, Kamera oder Mikrofon ab. Folgende Berechtigungen erteilt Android ohne Rückfrage:</p>
 <table>
 <thead><tr><th scope="col">Berechtigung</th><th scope="col">Zweck</th></tr></thead>
 <tbody>
@@ -84,6 +85,7 @@ address { font-style: normal; }
 <tr><td>Internetzugriff</td><td>Nur für den Download des Modells von GitHub</td></tr>
 </tbody>
 </table>
+<p>Ab Android 13 fragt Mortello beim ersten Modell-Download oder Vorbereiten der Spuren einmal, ob die App Benachrichtigungen anzeigen darf. Sie zeigen nur den Fortschritt dieser Vorgänge. Lehnst du ab, funktionieren beide trotzdem. Du kannst die Erlaubnis jederzeit in den Android-Einstellungen ändern.</p>
 
 <h2>Modell-Download von GitHub</h2>
 <p>Mit der Funktion „Spuren“ kannst du Gesang, Schlagzeug, Bass und Instrumente eines Titels einzeln regeln. Dafür braucht die App ein Modell. Sie lädt es erst herunter, wenn du auf „Modell herunterladen“ tippst. Ohne diesen Schritt baut Mortello keine Internetverbindung auf.</p>
@@ -107,7 +109,7 @@ address { font-style: normal; }
 
 <h2>Änderungen</h2>
 <p>Wenn sich die App so ändert, dass sie Daten verarbeitet, wird diese Datenschutzerklärung vorher angepasst. Es gilt die jeweils hier veröffentlichte Fassung.</p>
-<p class="date">Stand: 1. Januar 2027</p>
+<p class="date">Stand: 2. Januar 2027</p>
 </article>
 
 <article id="en" lang="en">
@@ -133,6 +135,7 @@ address { font-style: normal; }
 <li>the last viewed folder and the last selected playlist</li>
 <li>the settings for app language and equalizer, and the “Remember last folder” switch</li>
 <li>whether the initial setup has been completed</li>
+<li>whether the app has already asked for permission to show notifications</li>
 <li>the model for the “Stems” feature (around 79 MB), if you have downloaded it</li>
 <li>for songs you have prepared: the four separated stems as audio files, and the size and modification date of the music file</li>
 </ul>
@@ -145,7 +148,7 @@ address { font-style: normal; }
 <p>The backup runs through your Google account and is subject to Google’s privacy policy. The developer has no access to it. You can turn off backup in the Android settings.</p>
 
 <h2>Permissions</h2>
-<p>Mortello does not request permissions for storage, media, location, contacts, camera or microphone. The app only uses permissions that Android grants without asking:</p>
+<p>Mortello does not request permissions for storage, media, location, contacts, camera or microphone. Android grants the following permissions without asking:</p>
 <table>
 <thead><tr><th scope="col">Permission</th><th scope="col">Purpose</th></tr></thead>
 <tbody>
@@ -156,6 +159,7 @@ address { font-style: normal; }
 <tr><td>Internet access</td><td>Only for downloading the model from GitHub</td></tr>
 </tbody>
 </table>
+<p>On Android 13 and later, Mortello asks once, when you first download the model or prepare stems, whether the app may show notifications. They only show the progress of these operations. If you decline, both still work. You can change this permission at any time in the Android settings.</p>
 
 <h2>Model download from GitHub</h2>
 <p>The “Stems” feature lets you adjust the vocals, drums, bass and instruments of a song separately. The app needs a model for this. It only downloads the model when you tap “Download model”. Without this step, Mortello does not connect to the internet.</p>
@@ -179,7 +183,7 @@ address { font-style: normal; }
 
 <h2>Changes</h2>
 <p>If the app changes so that it processes data, this privacy policy will be updated beforehand. The version published here applies.</p>
-<p class="date">Last updated: 1 January 2027</p>
+<p class="date">Last updated: 2 January 2027</p>
 </article>
 
 <article id="fr" lang="fr">
@@ -205,6 +209,7 @@ address { font-style: normal; }
 <li>le dernier dossier affiché et la dernière playlist sélectionnée</li>
 <li>les réglages de la langue de l’application et de l’égaliseur, ainsi que l’option « Mémoriser le dernier dossier »</li>
 <li>si la configuration initiale est terminée</li>
+<li>si l’application a déjà demandé l’autorisation d’afficher des notifications</li>
 <li>le modèle de la fonction « Pistes » (environ 79 Mo), si vous l’avez téléchargé</li>
 <li>pour les morceaux que vous avez préparés : les quatre pistes séparées sous forme de fichiers audio, ainsi que la taille et la date de modification du fichier musical</li>
 </ul>
@@ -217,7 +222,7 @@ address { font-style: normal; }
 <p>La sauvegarde passe par votre compte Google et est soumise à la politique de confidentialité de Google. Le développeur n’y a pas accès. Vous pouvez désactiver la sauvegarde dans les paramètres d’Android.</p>
 
 <h2>Autorisations</h2>
-<p>Mortello ne demande aucune autorisation concernant le stockage, les médias, la position, les contacts, l’appareil photo ou le microphone. L’application utilise uniquement des autorisations qu’Android accorde sans vous solliciter :</p>
+<p>Mortello ne demande aucune autorisation concernant le stockage, les médias, la position, les contacts, l’appareil photo ou le microphone. Android accorde les autorisations suivantes sans vous solliciter :</p>
 <table>
 <thead><tr><th scope="col">Autorisation</th><th scope="col">Finalité</th></tr></thead>
 <tbody>
@@ -228,6 +233,7 @@ address { font-style: normal; }
 <tr><td>Accès à Internet</td><td>Uniquement pour télécharger le modèle depuis GitHub</td></tr>
 </tbody>
 </table>
+<p>À partir d’Android 13, Mortello vous demande une seule fois, lors du premier téléchargement du modèle ou de la première préparation des pistes, si l’application peut afficher des notifications. Elles indiquent uniquement la progression de ces opérations. Si vous refusez, les deux fonctionnent quand même. Vous pouvez modifier cette autorisation à tout moment dans les paramètres d’Android.</p>
 
 <h2>Téléchargement du modèle depuis GitHub</h2>
 <p>La fonction « Pistes » vous permet de régler séparément la voix, la batterie, la basse et les instruments d’un morceau. L’application a besoin d’un modèle pour cela. Elle ne le télécharge que lorsque vous appuyez sur « Télécharger le modèle ». Sans cette action, Mortello n’établit aucune connexion Internet.</p>
@@ -251,7 +257,7 @@ address { font-style: normal; }
 
 <h2>Modifications</h2>
 <p>Si l’application évolue de telle sorte qu’elle traite des données, cette politique de confidentialité sera adaptée au préalable. La version publiée ici fait foi.</p>
-<p class="date">Dernière mise à jour : 1er janvier 2027</p>
+<p class="date">Dernière mise à jour : 2 janvier 2027</p>
 </article>
 
 <article id="es" lang="es">
@@ -277,6 +283,7 @@ address { font-style: normal; }
 <li>la última carpeta mostrada y la última lista de reproducción seleccionada</li>
 <li>los ajustes de idioma de la aplicación y del ecualizador, así como la opción «Recordar la última carpeta»</li>
 <li>si se ha completado la configuración inicial</li>
+<li>si la aplicación ya ha pedido permiso para mostrar notificaciones</li>
 <li>el modelo de la función «Pistas» (unos 79 MB), si lo has descargado</li>
 <li>de las canciones que has preparado: las cuatro pistas separadas como archivos de audio, así como el tamaño y la fecha de modificación del archivo de música</li>
 </ul>
@@ -289,7 +296,7 @@ address { font-style: normal; }
 <p>La copia de seguridad se realiza a través de tu cuenta de Google y está sujeta a la política de privacidad de Google. El desarrollador no tiene acceso a ella. Puedes desactivar la copia de seguridad en los ajustes de Android.</p>
 
 <h2>Permisos</h2>
-<p>Mortello no solicita permisos de almacenamiento, contenido multimedia, ubicación, contactos, cámara ni micrófono. La aplicación solo utiliza permisos que Android concede sin preguntar:</p>
+<p>Mortello no solicita permisos de almacenamiento, contenido multimedia, ubicación, contactos, cámara ni micrófono. Android concede los siguientes permisos sin preguntar:</p>
 <table>
 <thead><tr><th scope="col">Permiso</th><th scope="col">Finalidad</th></tr></thead>
 <tbody>
@@ -300,6 +307,7 @@ address { font-style: normal; }
 <tr><td>Acceso a Internet</td><td>Solo para descargar el modelo desde GitHub</td></tr>
 </tbody>
 </table>
+<p>A partir de Android 13, Mortello pregunta una sola vez, al descargar el modelo o preparar las pistas por primera vez, si la aplicación puede mostrar notificaciones. Solo muestran el progreso de estas operaciones. Si no lo permites, ambas funcionan igualmente. Puedes cambiar este permiso en cualquier momento en los ajustes de Android.</p>
 
 <h2>Descarga del modelo desde GitHub</h2>
 <p>La función «Pistas» te permite ajustar por separado la voz, la batería, el bajo y los instrumentos de una canción. Para ello, la aplicación necesita un modelo. Solo lo descarga cuando pulsas «Descargar modelo». Sin este paso, Mortello no se conecta a Internet.</p>
@@ -323,7 +331,7 @@ address { font-style: normal; }
 
 <h2>Cambios</h2>
 <p>Si la aplicación cambia de forma que trate datos, esta política de privacidad se adaptará previamente. Se aplica la versión publicada aquí en cada momento.</p>
-<p class="date">Última actualización: 1 de enero de 2027</p>
+<p class="date">Última actualización: 2 de enero de 2027</p>
 </article>
 
 <article id="it" lang="it">
@@ -349,6 +357,7 @@ address { font-style: normal; }
 <li>l’ultima cartella visualizzata e l’ultima playlist selezionata</li>
 <li>le impostazioni della lingua dell’app e dell’equalizzatore, nonché l’opzione «Ricorda l’ultima cartella»</li>
 <li>se la configurazione iniziale è stata completata</li>
+<li>se l’app ha già chiesto l’autorizzazione a mostrare notifiche</li>
 <li>il modello per la funzione «Tracce» (circa 79 MB), se lo hai scaricato</li>
 <li>per i brani che hai preparato: le quattro tracce separate come file audio, nonché la dimensione e la data di modifica del file musicale</li>
 </ul>
@@ -361,7 +370,7 @@ address { font-style: normal; }
 <p>Il backup avviene tramite il tuo account Google ed è soggetto alle norme sulla privacy di Google. Lo sviluppatore non vi ha accesso. Puoi disattivare il backup nelle impostazioni di Android.</p>
 
 <h2>Autorizzazioni</h2>
-<p>Mortello non richiede autorizzazioni per archiviazione, contenuti multimediali, posizione, contatti, fotocamera o microfono. L’app utilizza solo autorizzazioni che Android concede senza chiedere conferma:</p>
+<p>Mortello non richiede autorizzazioni per archiviazione, contenuti multimediali, posizione, contatti, fotocamera o microfono. Android concede le seguenti autorizzazioni senza chiedere conferma:</p>
 <table>
 <thead><tr><th scope="col">Autorizzazione</th><th scope="col">Scopo</th></tr></thead>
 <tbody>
@@ -372,6 +381,7 @@ address { font-style: normal; }
 <tr><td>Accesso a Internet</td><td>Solo per scaricare il modello da GitHub</td></tr>
 </tbody>
 </table>
+<p>A partire da Android 13, Mortello chiede una sola volta, al primo download del modello o alla prima preparazione delle tracce, se l’app può mostrare notifiche. Queste mostrano solo l’avanzamento di tali operazioni. Se rifiuti, entrambe funzionano comunque. Puoi modificare questa autorizzazione in qualsiasi momento nelle impostazioni di Android.</p>
 
 <h2>Download del modello da GitHub</h2>
 <p>La funzione «Tracce» ti permette di regolare separatamente voce, batteria, basso e strumenti di un brano. Per farlo, l’app ha bisogno di un modello. Lo scarica solo quando tocchi «Scarica modello». Senza questo passaggio, Mortello non si connette a Internet.</p>
@@ -395,7 +405,7 @@ address { font-style: normal; }
 
 <h2>Modifiche</h2>
 <p>Se l’app cambia in modo tale da trattare dati, la presente informativa sulla privacy verrà adeguata in anticipo. Vale la versione di volta in volta pubblicata qui.</p>
-<p class="date">Ultimo aggiornamento: 1 gennaio 2027</p>
+<p class="date">Ultimo aggiornamento: 2 gennaio 2027</p>
 </article>
 
 </main>
